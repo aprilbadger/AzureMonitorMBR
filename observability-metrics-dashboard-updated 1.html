@@ -501,7 +501,8 @@ function setProduct(id){state.product=id;state.platform="";$("platform").innerHT
 function navigateReport(name,product=state.product,tenant=state.tenant,focus=false){
  state.page=name;if(state.product!==product)setProduct(product);state.tenant=tenant;
  const route="#"+(name==="convergence"?"l2/logs-convergence":name==="detail"?"l2/"+state.product:name)+(name==="convergence"&&convergenceState.view==="metrics"?"?view=metrics":tenant?"?tenant="+encodeURIComponent(tenant):"");
- if(location.hash!==route)history.pushState(null,"",route);
+ // Preview frames can inherit a base URL belonging to a different document.
+ if(location.hash!==route)history.pushState(null,"",location.href.split("#")[0]+route);
  render();if(focus){$("report").focus({preventScroll:true});window.scrollTo({top:0,behavior:"instant"});}$("announcements").textContent="Showing "+$("page-title").textContent;
 }
 function showPage(name,focus=false){if(name==="convergence")convergenceState.view="scorecard";navigateReport(name,state.product,name==="convergence"?"":state.tenant,focus);}
