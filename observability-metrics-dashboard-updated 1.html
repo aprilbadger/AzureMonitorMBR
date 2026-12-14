@@ -3,7 +3,7 @@
 <head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; frame-src file:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Observability business | Semantic-model &amp; report mock</title>
 <style>
 :root{--teal:#007f78;--bright:#02b9a7;--dark:#064e49;--nav:#58696b;--ink:#24383c;--muted:#607176;--line:#dce4e5;--paper:#fff;--bg:#f4f7f7;--violet:#7161b7}
@@ -27,8 +27,8 @@
     <button class="nav-button" data-page="overview" aria-current="page">01 &nbsp; L1 Overview</button>
     <button class="nav-button" data-page="tenants">02 &nbsp; Usage by tenant</button>
   </nav>
-  <details class="report-group" id="area-reports" open><summary>Eight L2 drill-down reports</summary><nav id="product-nav" aria-label="Area L2 reports"></nav></details>
-  <div class="side-footer">Overview + tenant usage + eight L2 reports.<br>Three report types. One proposed model.<br><br><strong>ILLUSTRATIVE ONLY</strong><br>L1 ACR includes November MBR figures. Other metrics and drilldowns are synthetic. No live sources are connected.</div>
+  <details class="report-group" id="area-reports" open><summary>Nine L2 drill-down reports</summary><nav id="product-nav" aria-label="Area L2 reports"></nav></details>
+  <div class="side-footer">Overview + tenant usage + nine L2 reports.<br>Three report types. One proposed model.<br><br><strong>ILLUSTRATIVE ONLY</strong><br>L1 ACR includes November MBR figures. Other metrics and drilldowns are synthetic. No live sources are connected.</div>
 </aside>
 <div class="main">
   <div class="toolbar"><span><strong>REPORT MOCK</strong> &nbsp;/&nbsp; Observability business</span><span class="toolbar-right">Semantic-model proposal &middot; Not deployed</span><span class="demo-tag">PARTIAL MBR DATA</span></div>
@@ -49,6 +49,27 @@
     <p class="scope-note" id="scope" role="status" aria-live="polite"></p>
     <section id="page-overview" class="page" aria-label="L1 Overview">
       <div style="padding:14px;margin:12px 0;border:1px solid #8195a0;border-radius:8px"><strong>November 2026 MBR snapshot — $342.4M across four reported segments (external; Unknown excluded).</strong><br>Source: <a href="https://microsoft.sharepoint.com/teams/AzureMonitoring-v-TeamSync/_layouts/15/Doc.aspx?sourcedoc=%7BF912F6E3-E174-4A85-8189-41C3B5F63302%7D">December Azure Monitor MBR, November scorecard</a>. Allocated ACR, not direct meter revenue. Security is combined, not Sentinel-only. Agent ACR uses GB × $2.13 in the new model; amount not supplied. ISOC and Fabric pending; Unknown ACR under investigation. Other metrics and L2/tenant views remain synthetic. MBR snapshot is available for November, all countries/segments and external or all customer types only.</div><div class="overview-matrix" id="overview-matrix"></div>
+      <section class="area-row" id="logs-convergence" aria-labelledby="logs-convergence-title" style="--area-color:#168e9b;margin-top:14px">
+        <div class="area-label"><h2 id="logs-convergence-title" style="font-size:14px;margin-bottom:4px">Logs Convergence</h2><small>Storage / compute / savings</small></div>
+        <a class="kpi kpi-link" href="#l2/logs-convergence" data-page="convergence" title="Storage capacity permanently reclaimed from Geneva and other in-scope systems through convergence">
+          <div class="kpi-top"><span>Storage Released</span><span class="info" aria-label="Storage capacity permanently reclaimed from Geneva and other in-scope systems through convergence" title="Storage capacity permanently reclaimed from Geneva and other in-scope systems through convergence">i</span></div>
+          <div class="kpi-body"><strong class="kpi-value">0.2EB</strong><span class="convergence-trend" style="display:contents" role="img" aria-label="Illustrative flat trend; historical values not supplied" title="Illustrative flat trend; historical values not supplied"></span></div>
+          <span class="delta neutral" title="Illustrative placeholder; prior-month values not supplied">0.0% vs prior month</span>
+          <div class="kpi-foot">EB / PB</div>
+        </a>
+        <a class="kpi kpi-link" href="#l2/logs-convergence" data-page="convergence" title="Compute capacity permanently returned through consolidation and retirement">
+          <div class="kpi-top"><span>vCores Released</span><span class="info" aria-label="Compute capacity permanently returned through consolidation and retirement" title="Compute capacity permanently returned through consolidation and retirement">i</span></div>
+          <div class="kpi-body"><strong class="kpi-value">TBD</strong><span class="convergence-trend" style="display:contents" role="img" aria-label="Illustrative flat trend; historical values not supplied" title="Illustrative flat trend; historical values not supplied"></span></div>
+          <span class="delta neutral" title="Illustrative placeholder; prior-month values not supplied">0.0% vs prior month</span>
+          <div class="kpi-foot">vCores</div>
+        </a>
+        <a class="kpi kpi-link" href="#l2/logs-convergence" data-page="convergence" title="Finance-validated net savings attributable to convergence">
+          <div class="kpi-top"><span>Savings Realized</span><span class="info" aria-label="Finance-validated net savings attributable to convergence" title="Finance-validated net savings attributable to convergence">i</span></div>
+          <div class="kpi-body"><strong class="kpi-value">TBD</strong><span class="convergence-trend" style="display:contents" role="img" aria-label="Illustrative flat trend; historical values not supplied" title="Illustrative flat trend; historical values not supplied"></span></div>
+          <span class="delta neutral" title="Illustrative placeholder; prior-month values not supplied">0.0% vs prior month</span>
+          <div class="kpi-foot">$M</div>
+        </a>
+      </section>
       <p class="hint"><strong>Read across, not down.</strong> MAT counts distinct active tenants within each area; a tenant can appear in several areas. Do not sum product MAT. ACR is monthly USD, not ARR. Product attach is sending / eligible tenants. <strong>Agentic Operations MAU</strong> counts distinct active human-user identities across observability, SRE and coding agents, deduplicated across agent types; not agents, API clients or service principals.</p>
     </section>
     <section id="page-tenants" class="page" aria-label="Usage by tenant" hidden>
@@ -70,6 +91,10 @@
         </div><div class="table-footer" id="tenant-footer"></div>
       </div>
       <p class="hint"><strong>One parent per tenant, not a tenant-product flat list.</strong> Parent ACR reconciles its eight product rows. Do not sum native GB, events, actions and API calls, or average product attach rates; overall tenant attach is N/A. Each child shows activity and tenant-level sending / eligible status; Agentic Operations shows distinct human MAU instead. An active-tenant flag is not user MAU. Expansion is retained during sorting/filtering; product drill-through scopes L2 to that tenant.</p>
+    </section>
+    <section id="page-convergence" class="page" aria-label="Logs Convergence L2 drill-down report" hidden>
+      <iframe title="Logs Convergence scorecard" src="file:///D:/Code/AzMonIQ/Observability/logs-convergence/scorecard/index.html" loading="lazy" style="display:block;width:100%;height:80vh;min-height:700px;border:0;background:white"></iframe>
+      <p class="small muted">Embedded local scorecard; uses its own filters. The source file must remain available at its configured local path.</p>
     </section>
     <section id="page-detail" class="page" aria-label="L2 Product detail" hidden>
       <div class="product-controls">
@@ -218,6 +243,7 @@ function tiles(product,platform="",drill=false){
 }
 function renderOverview(){
  $("overview-matrix").innerHTML=PRODUCTS.map(p=>'<div class="area-row" data-area="'+p.id+'" style="--area-color:'+p.color+'"><div class="area-label"><button data-drill-product="'+p.id+'" title="Open '+esc(p.name)+' L2 report">'+esc(p.id==='sentinel'?'Security (combined)':p.name)+' &rarr;</button><small>'+esc(p.hint)+'</small></div>'+tiles(p,"",true)+'</div>').join("");
+ document.querySelectorAll("#logs-convergence .convergence-trend").forEach(chart=>{chart.innerHTML=spark([1,1,1,1,1,1],"#168e9b");});
 }
 function renderTenants(){
  const rows=tenantRows(),money=n=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",minimumFractionDigits:2}).format(n);
@@ -271,42 +297,49 @@ function renderDetail(){
 }
 function render(){
  const titles={overview:["01 / L1 Overview","The observability business, at a glance.","Eight product areas. L1 ACR uses available MBR figures; MAT and attach remain synthetic. Agentic Operations uses human-user MAU instead."],tenants:["02 / Usage by tenant","From the portfolio to a tenant.","One expandable tenant, eight product areas. Open any product row in its own tenant-scoped L2 report."],detail:["L2 / "+productById(state.product).name,productById(state.product).name,"This area's drill-down report. Platform/subarea funnels, activity trends and detail live here, not in another report tier."]};
+ titles.convergence=["L2 / Logs Convergence","Logs Convergence","Storage released, vCores released and savings realized. Embedded local scorecard with its own filters."];
+ const convergence=state.page==="convergence";
  const title=titles[state.page];$("page-eyebrow").textContent=title[0];$("page-title").textContent=title[1];$("page-subtitle").textContent=title[2];
- document.title=(state.page==="detail"?productById(state.product).name:state.page==="tenants"?"Usage by tenant":"L1 Overview")+" | Synthetic observability report mock";
+ document.title=(convergence?"Logs Convergence":state.page==="detail"?productById(state.product).name:state.page==="tenants"?"Usage by tenant":"L1 Overview")+" | Synthetic observability report mock";
  $("page-detail").setAttribute("aria-label",productById(state.product).name+" L2 drill-down report");
- for(const name of ["overview","tenants","detail"])$("page-"+name).hidden=state.page!==name;
+ for(const name of ["overview","tenants","detail","convergence"])$("page-"+name).hidden=state.page!==name;
+ document.querySelector('[aria-label="Shared report filters"]').hidden=convergence;
+ $("scope").hidden=convergence;
+ $("model-button").hidden=convergence;
+ $("semantic-contract").hidden=convergence;
  document.querySelectorAll("[data-page]").forEach(b=>b.setAttribute("aria-current",b.dataset.page===state.page?"page":"false"));
  document.querySelectorAll("#product-nav [data-drill-product]").forEach(b=>b.setAttribute("aria-current",state.page==="detail"&&b.dataset.drillProduct===state.product?"page":"false"));
- $("report-breadcrumb").hidden=state.page!=="detail";
- $("report-breadcrumb").innerHTML='<button data-page="overview">L1 Overview</button><span aria-hidden="true">/</span><button data-unscoped-report="'+state.product+'">'+esc(productById(state.product).name)+'</button>'+(state.tenant?'<span aria-hidden="true">/</span><span>'+esc(TENANTS.find(t=>t.id===state.tenant).alias)+'</span>':'');
+ $("report-breadcrumb").hidden=state.page!=="detail"&&!convergence;
+ $("report-breadcrumb").innerHTML='<button data-page="overview">L1 Overview</button><span aria-hidden="true">/</span>'+(convergence?'<span>Logs Convergence</span>':'<button data-unscoped-report="'+state.product+'">'+esc(productById(state.product).name)+'</button>'+(state.tenant?'<span aria-hidden="true">/</span><span>'+esc(TENANTS.find(t=>t.id===state.tenant).alias)+'</span>':''));
  const tenants=TENANTS.filter(tenantMatches),all=scoped(),portfolioMAT=new Set(all.filter(r=>r.active).map(r=>r.tenantId)).size;
  $("scope").innerHTML='<strong>Illustrative only.</strong> '+esc(monthLabel(state.month))+' &middot; '+tenants.length+' synthetic tenants in shared scope &middot; '+portfolioMAT+' distinct active across any product (deduplicated, not product MAT sum).';
  $("tenant-focus").hidden=!state.tenant;if(state.tenant)$("tenant-focus").querySelector("span").textContent=TENANTS.find(t=>t.id===state.tenant).alias+" (drill-through)";
  $("tenant-product").value=state.tenantProduct;
- if(state.page==="overview")renderOverview();else if(state.page==="tenants")renderTenants();else renderDetail();
+ if(state.page==="overview")renderOverview();else if(state.page==="tenants")renderTenants();else if(state.page==="detail")renderDetail();
 }
 function setProduct(id){state.product=id;state.platform="";$("platform").innerHTML='<option value="">All subareas</option>'+productById(id).platforms.map(p=>'<option>'+esc(p)+'</option>').join("");}
 function navigateReport(name,product=state.product,tenant=state.tenant,focus=false){
  state.page=name;if(state.product!==product)setProduct(product);state.tenant=tenant;
- const route="#"+(name==="detail"?"l2/"+state.product:name)+(tenant?"?tenant="+encodeURIComponent(tenant):"");
+ const route="#"+(name==="convergence"?"l2/logs-convergence":name==="detail"?"l2/"+state.product:name)+(tenant?"?tenant="+encodeURIComponent(tenant):"");
  if(location.hash!==route)history.pushState(null,"",route);
  render();if(focus){$("report").focus({preventScroll:true});window.scrollTo({top:0,behavior:"instant"});}$("announcements").textContent="Showing "+$("page-title").textContent;
 }
-function showPage(name,focus=false){navigateReport(name,state.product,state.tenant,focus);}
+function showPage(name,focus=false){navigateReport(name,state.product,name==="convergence"?"":state.tenant,focus);}
 function readRoute(){
  const [path,query=""]=location.hash.slice(1).split("?"),[page,id]=path.split("/"),tenant=new URLSearchParams(query).get("tenant")||"";
- const validTenant=!tenant||TENANTS.some(t=>t.id===tenant),validPage=!path||["overview","tenants"].includes(path)||(page==="l2"&&productById(id));
+ const convergence=page==="l2"&&id==="logs-convergence";
+ const validTenant=!tenant||TENANTS.some(t=>t.id===tenant),validPage=!path||["overview","tenants"].includes(path)||(page==="l2"&&(convergence||productById(id)));
  if(!validTenant||!validPage){state.page="overview";state.tenant="";render();$("announcements").textContent="Unknown mock report or tenant route. Showing overview.";return;}
- state.page=page==="l2"?"detail":page||"overview";if(page==="l2")setProduct(id);state.tenant=tenant;render();
+ state.page=convergence?"convergence":page==="l2"?"detail":page||"overview";if(page==="l2"&&!convergence)setProduct(id);state.tenant=convergence?"":tenant;render();
 }
 $("month").innerHTML=MONTHS.map(m=>'<option value="'+m+'">'+monthLabel(m)+'</option>').join("");$("month").value=state.month;
 $("tenant-product").innerHTML='<option value="">All product areas</option>'+PRODUCTS.map(p=>'<option value="'+p.id+'">'+esc(p.name)+'</option>').join("");
-$("product-nav").innerHTML=PRODUCTS.map(p=>'<button class="nav-button nav-product" data-drill-product="'+p.id+'">'+esc(p.name)+'</button>').join("");
+$("product-nav").innerHTML=PRODUCTS.map(p=>'<button class="nav-button nav-product" data-drill-product="'+p.id+'">'+esc(p.name)+'</button>').join("")+'<button class="nav-button nav-product" data-page="convergence">Logs Convergence</button>';
 $("contract-products").innerHTML=PRODUCTS.map(p=>'<tr><td>'+esc(p.name)+'</td><td>'+esc(p.eligible)+'</td><td>'+esc(p.activity)+'</td></tr>').join("");
 setProduct(state.product);
 document.addEventListener("click",event=>{
  if(event.target.closest(".skip")){event.preventDefault();$("report").focus();return;}
- const pageButton=event.target.closest("[data-page]");if(pageButton)showPage(pageButton.dataset.page,true);
+ const pageButton=event.target.closest("[data-page]");if(pageButton){event.preventDefault();showPage(pageButton.dataset.page,true);}
  const productButton=event.target.closest("[data-drill-product]");if(productButton){event.preventDefault();setProduct(productButton.dataset.drillProduct);showPage("detail",true);}
  const drill=event.target.closest("[data-tenant-drill]");if(drill){event.preventDefault();setProduct(drill.dataset.product);navigateReport("detail",drill.dataset.product,drill.dataset.tenantDrill,true);}
  const unscoped=event.target.closest("[data-unscoped-report]");if(unscoped)navigateReport("detail",unscoped.dataset.unscopedReport,"",true);
